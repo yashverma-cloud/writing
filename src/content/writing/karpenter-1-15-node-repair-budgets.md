@@ -2,9 +2,12 @@
 title: 'Karpenter 1.15 repairs nodes inside your disruption budgets'
 description: 'Node repair is now a voluntary disruption in Karpenter 1.15, so a budget that freezes disruption now freezes repair too.'
 published: '2026-12-11'
+updated: '2027-01-01'
 draft: false
 kind: note
 ---
+
+**Update, 1 January 2027:** Karpenter 1.16 reverses this. A budget with no reasons no longer limits node repair; if a budget should limit it, add `Unhealthy` to its reasons. The details are in [Karpenter 1.16 lets repair through a frozen budget](https://writing.yashverma.cloud/karpenter-1-16-node-repair-budgets/). What follows describes 1.15.
 
 Karpenter 1.15 turns node repair into a voluntary disruption, and that changes what your disruption budgets do.
 
